@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampusConnect | Online Campus Club & Activity Portal</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="logo">✦</span> CampusConnect</a>
+    <nav class="navlinks"><a href="#clubs">Explore Clubs</a><a href="#events">Events</a><a href="#activities">Activities</a></nav>
+    <div class="nav-actions"><a class="btn btn-light" href="#clubs">Find a Club</a><button class="btn btn-primary" onclick="showToast('Welcome! Sign-in can be connected to your college account.')">Log In</button><button class="btn btn-outline mobile-menu" onclick="document.querySelector('.navlinks').style.display='flex'">☰</button></div>
+  </div>
+</header>
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow"><span></span> Your campus, your community</span>
+   <h1>Find your people.<br><em>Make your moment.</em></h1>
+   <p>Discover student clubs, join exciting activities, and make your college life unforgettable. Your next campus experience starts here.</p>
+   <div class="hero-buttons"><a class="btn btn-primary" href="#clubs">Explore clubs <span>↗</span></a><a class="btn btn-outline" href="#events">Upcoming events</a></div>
+   <div class="hero-note"><div class="avatars"><span>🎨</span><span>💻</span><span>🎸</span><span>⚽</span></div><span><strong>1,200+</strong> students are getting involved</span></div>
+  </div>
+  <div class="hero-art" aria-label="Campus activity illustration">
+   <div class="orbit"></div>
+   <div class="float-card main-card"><div class="card-top"><span class="tiny-label">CLUB SPOTLIGHT</span><span class="mini-icon">💡</span></div><h3>Innovation Club</h3><p>Build ideas. Create impact.</p><div class="progress"><span></span></div><div class="card-top"><span class="tiny-label">72% spots filled</span><span class="tiny-label">36 / 50</span></div></div>
+   <div class="float-card member-float"><span class="mini-icon" style="background:#e3f8ef">🎉</span><div><strong>New connections</strong><small>Meet your campus crew</small></div></div>
+   <div class="float-card event-float"><div class="datebox"><small>DEC</small>12</div><div><strong style="display:block;font-size:13px">Campus Fest 2026</strong><small style="color:var(--muted);font-size:11px">Music · Games · Friends</small></div></div>
+  </div>
+ </div>
+</section>
+<div class="wrap"><div class="stats">
+ <div class="stat"><strong>24+</strong><span>Student clubs</span></div><div class="stat"><strong>60+</strong><span>Events every year</span></div><div class="stat"><strong>1.2K</strong><span>Active students</span></div><div class="stat"><strong>100%</strong><span>Campus spirit</span></div>
+</div></div>
+<section class="section" id="clubs"><div class="wrap">
+ <div class="section-head"><div><span class="section-kicker">Discover your passion</span><h2>Find a club to call yours</h2><p>Explore communities that match your interests and try something new.</p></div><label class="searchbar">⌕ <input id="clubSearch" type="search" placeholder="Search clubs..." aria-label="Search clubs"></label></div>
+ <div class="filters" id="filters"><button class="filter active" data-filter="All">All clubs</button><button class="filter" data-filter="Technology">Technology</button><button class="filter" data-filter="Arts">Arts & Culture</button><button class="filter" data-filter="Sports">Sports</button><button class="filter" data-filter="Social">Social</button></div>
+ <div class="club-grid" id="clubGrid"></div>
+</div></section>
+<section class="section events-section" id="events"><div class="wrap">
+ <div class="section-head"><div><span class="section-kicker">Save the date</span><h2>Happening on campus</h2><p>Make plans, bring your friends, and be part of the action.</p></div><a href="#activities" class="btn btn-outline">See all activities ↗</a></div>
+ <div class="event-grid">
+  <article class="featured-event"><span class="event-pill">FEATURED EVENT · REGISTRATION OPEN</span><h3>Campus Fest 2026</h3><p>A day full of music, creativity, games, and unforgettable campus memories.</p><div class="event-meta"><span>📅 Dec 12, 2026</span><span>📍 College Ground</span></div><button class="btn" onclick="registerEvent('Campus Fest 2026')">Register for event ↗</button></article>
+  <div class="event-list">
+   <article class="event-row"><div class="event-date"><small>DEC</small>05</div><div class="event-info"><h4>CodeSprint Hackathon</h4><p>💻 Innovation Lab · 9:30 AM</p></div><span class="event-arrow">↗</span></article>
+   <article class="event-row"><div class="event-date" style="background:#e4f8ef;color:#19865e"><small>DEC</small>09</div><div class="event-info"><h4>Art & Design Showcase</h4><p>🎨 Student Centre · 2:00 PM</p></div><span class="event-arrow">↗</span></article>
+   <article class="event-row"><div class="event-date" style="background:#fff0df;color:#c77b19"><small>DEC</small>18</div><div class="event-info"><h4>Friendly Sports Meet</h4><p>⚽ Main Ground · 4:00 PM</p></div><span class="event-arrow">↗</span></article>
+  </div>
+ </div>
+ <div class="activity-banner" id="activities"><div><h3>Ready to get involved?</h3><p>Join a club, register for an event, and make your campus story.</p></div><a href="#clubs" class="btn btn-primary">Start exploring ↗</a></div>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><div class="footer-brand"><span class="logo">✦</span> CampusConnect</div><div class="footer-text">Online Campus Club & Activity Portal · Made for student life</div><div class="footer-text">© 2026 CampusConnect</div></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
